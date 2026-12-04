@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- orejas de gato -->
+  <path d="M46 70 L52 22 L86 50 Z" fill="#C92E4F" stroke="#C92E4F" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M154 70 L148 22 L114 50 Z" fill="#C92E4F" stroke="#C92E4F" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M55 58 L58 36 L74 49 Z" fill="#FF9DB2"/>
+  <path d="M145 58 L142 36 L126 49 Z" fill="#FF9DB2"/>
+  <!-- cuerpo de la manzana -->
+  <path d="M100 58 C82 40 30 40 24 94 C18 146 56 188 82 184 C92 182 95 178 100 178 C105 178 108 182 118 184 C144 188 182 146 176 94 C170 40 118 40 100 58 Z" fill="#E5466F"/>
+  <path d="M100 58 C82 40 30 40 24 94 C21 120 30 146 46 164 C40 140 40 104 60 80 C72 66 88 62 100 64 Z" fill="#F0607F" opacity=".7"/>
+  <!-- tallo y hoja -->
+  <path d="M100 60 C100 44 104 32 112 22" stroke="#7A4A2A" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M110 30 C122 10 152 8 162 14 C154 34 130 44 110 30 Z" fill="#1FA653"/>
+  <path d="M114 29 C128 24 142 20 156 15" stroke="#137A3B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- brillo -->
+  <ellipse cx="56" cy="92" rx="9" ry="16" fill="#fff" opacity=".55" transform="rotate(25 56 92)"/>
+  <!-- carita -->
+  <path d="M68 118 Q76 108 84 118" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M116 118 Q124 108 132 118" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M90 134 Q95 142 100 134 Q105 142 110 134" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="62" cy="134" rx="8" ry="5" fill="#FF9DB2"/>
+  <ellipse cx="138" cy="134" rx="8" ry="5" fill="#FF9DB2"/>
+</svg>
