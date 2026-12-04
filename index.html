@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Apple Club · Clases de inglés y francés</title>
+<title>The Apple Club · Habla inglés o francés con confianza</title>
 <meta name="description" content="Clases personalizadas de inglés y francés. Material de repaso y una plataforma interactiva con tus clases guardadas. $30.000 la hora.">
 <meta name="theme-color" content="#E5466F">
 <meta property="og:title" content="The Apple Club · Clases de inglés y francés">
@@ -203,6 +203,17 @@ footer small{opacity:.6}
 .ap.vis{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.ap{opacity:1;transform:none;transition:none}.escena .mz,.escena .ic{animation:none}html{scroll-behavior:auto}}
 
+
+/* ¿te pasa? */
+.dolor{padding-bottom:10px}
+.dol{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.dol .d{background:#fff;border-radius:24px;padding:26px 28px;box-shadow:0 5px 0 #DCE1F2;position:relative}
+.dol .q{font-family:Poppins;font-weight:800;font-size:1.25rem;line-height:1.25;display:block;color:var(--tinta)}
+.dol p{margin-top:12px;color:var(--suave);line-height:1.55;font-weight:500;font-size:1.05rem;padding-left:34px;position:relative}
+.dol p:before{content:"";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
+.dol p b{color:var(--tinta)}
+@media (max-width:760px){.dol{grid-template-columns:1fr}}
+
 /* responsive */
 @media (max-width:980px){
   .nav nav{display:none}
@@ -249,6 +260,7 @@ footer small{opacity:.6}
   <div class="cont">
     <a class="marca" href="#inicio" aria-label="The Apple Club, inicio"><span class="logo"><img src="img/logo-apple-club.svg" alt=""></span><b>The <span>Apple</span> Club</b></a>
     <nav aria-label="Secciones">
+      <a href="#te-pasa">Por qué nosotros</a>
       <a href="#clases">Clases</a>
       <a href="#plataforma">Plataforma</a>
       <a href="#precio">Precio</a>
@@ -263,8 +275,8 @@ footer small{opacity:.6}
 <section class="hero" id="inicio">
   <div class="cont">
     <div>
-      <h1>Aprende idiomas <span class="a">a tu</span> <span class="r">manera.</span></h1>
-      <p class="lead">Clases personalizadas de inglés y francés que se adaptan a tu nivel, a tu ritmo y a lo que de verdad necesitas aprender.</p>
+      <h1>Habla inglés o francés <span class="r">con confianza.</span></h1>
+      <p class="lead">Clases 1 a 1 hechas para ti. Aprendes lo que de verdad necesitas, a tu ritmo, y practicas entre clases con tu propia plataforma.</p>
       <div class="chips">
         <span style="background:var(--azul);--o:var(--azul-o)"><img src="img/ic-mundo.webp" alt="">English</span>
         <span style="background:var(--rosa);--o:var(--rosa-o)"><img src="img/ic-torre-eiffel.webp" alt="">Français</span>
@@ -273,7 +285,7 @@ footer small{opacity:.6}
         <a class="btn btn-wa wa" href="#"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2c.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Agenda tu primera clase</a>
         <a class="btn btn-blanco" href="#clases">Cómo son las clases</a>
       </div>
-      <p class="precio-mini"><b>$30.000</b> la hora · material y plataforma incluidos</p>
+      <p class="precio-mini"><b>$30.000 la hora</b> · todo incluido: clase, material y plataforma</p>
     </div>
     <div class="escena" aria-hidden="true">
       <div class="cel"><div class="isla"></div><div class="pan">
@@ -297,19 +309,35 @@ footer small{opacity:.6}
 
 <div class="tira">
   <div class="cont">
-    <div class="it ap"><img src="img/ic-amigos.webp" alt=""><span><b>Clases 1 a 1</b><small>Personalizadas, en inglés o francés</small></span></div>
-    <div class="it ap"><img src="img/ic-nota.webp" alt=""><span><b>Material de repaso</b><small>Después de cada clase</small></span></div>
-    <div class="it ap"><img src="img/ic-movil.webp" alt=""><span><b>Tu plataforma</b><small>Clases y recursos guardados</small></span></div>
+    <div class="it ap"><img src="img/ic-amigos.webp" alt=""><span><b>100 % a tu medida</b><small>Tú eliges qué y cómo aprender</small></span></div>
+    <div class="it ap"><img src="img/ic-nota.webp" alt=""><span><b>Nada se te olvida</b><small>Material de repaso en cada clase</small></span></div>
+    <div class="it ap"><img src="img/ic-movil.webp" alt=""><span><b>Practica cuando quieras</b><small>Tu plataforma, en el celular</small></span></div>
   </div>
 </div>
+
+<!-- ¿TE PASA? -->
+<section class="dolor" id="te-pasa">
+  <div class="cont">
+    <div class="sec-cab ap">
+      <span class="eti">¿Te suena?</span>
+      <h2>Si alguna te pasa, estas clases son para ti.</h2>
+    </div>
+    <div class="dol">
+      <div class="d ap"><span class="q">«Entiendo, pero me bloqueo al hablar.»</span><p><b>Hablas desde la primera clase,</b> en un espacio sin presión donde equivocarse está bien.</p></div>
+      <div class="d ap"><span class="q">«Empiezo con una app y la dejo.»</span><p><b>Tienes a una persona real</b> que te acompaña, te corrige y te mantiene en ritmo.</p></div>
+      <div class="d ap"><span class="q">«En los cursos grupales voy al ritmo de otros.»</span><p><b>La clase es solo tuya:</b> vamos a tu velocidad y sobre lo que te sirve.</p></div>
+      <div class="d ap"><span class="q">«De una semana a otra se me olvida todo.»</span><p><b>Repasas en tu plataforma</b> con el material de cada clase, cuando quieras.</p></div>
+    </div>
+  </div>
+</section>
 
 <!-- CLASES -->
 <section id="clases">
   <div class="cont">
     <div class="sec-cab ap">
       <span class="eti">Cómo son las clases</span>
-      <h2>Nada de un plan igual para todos.</h2>
-      <p>Cada persona aprende un idioma por una razón distinta. En la primera clase vemos tu nivel y lo que quieres lograr, y desde ahí armamos cada sesión. Tú decides en qué nos enfocamos.</p>
+      <h2>Tú eliges en qué enfocarte.</h2>
+      <p>No te ponemos a seguir un libro de principio a fin. En la primera clase vemos tu nivel y tu meta, y cada clase va directo a lo que te sirve.</p>
     </div>
     <div class="enfoques">
       <div class="enf ap" style="background:var(--azul);--o:var(--azul-o)"><h3>Hablar</h3><p>Pronunciación, fluidez y confianza para expresarte sin miedo.</p><img src="img/ic-microfono.webp" alt=""></div>
@@ -333,8 +361,8 @@ footer small{opacity:.6}
   <div class="cont">
     <div class="sec-cab ap">
       <span class="eti">El método</span>
-      <h2>Primero entiendes, después practicas.</h2>
-      <p>Nunca te evaluamos algo que no te hayamos enseñado. Cada clase sigue cuatro pasos.</p>
+      <h2>Un método que sí funciona.</h2>
+      <p>Primero entiendes, después practicas. Nunca te preguntamos algo que no te hayamos enseñado.</p>
     </div>
     <div class="pasos4 ap">
       <div style="--c:var(--azul)"><span class="n">01</span><b>Entender</b><p>Te explicamos con ejemplos claros y en español cuando hace falta.</p></div>
@@ -374,8 +402,8 @@ footer small{opacity:.6}
     <div>
       <div class="sec-cab ap">
         <span class="eti">Tu plataforma de clase</span>
-        <h2>Lo que vemos en clase no se queda en clase.</h2>
-        <p>Cada estudiante tiene su propio espacio en línea, con su usuario. Ahí quedan guardadas tus clases y los recursos para que repases cuando quieras.</p>
+        <h2>Sigues aprendiendo entre clase y clase.</h2>
+        <p>Una hora a la semana no basta si todo se olvida. Por eso cada estudiante tiene su propio espacio en línea con sus clases, vocabulario y ejercicios, para repasar unos minutos cuando quiera.</p>
       </div>
       <div class="feats">
         <div class="feat ap"><img src="img/ic-libros.webp" alt=""><div><b>Tus clases guardadas</b><p>Cada clase queda con su tema, sus explicaciones y sus ejemplos.</p></div></div>
@@ -392,7 +420,7 @@ footer small{opacity:.6}
   <div class="cont">
     <div class="sec-cab ap">
       <span class="eti">Dos idiomas, un mismo método</span>
-      <h2>Elige con cuál empezamos.</h2>
+      <h2>Inglés o francés. Todo incluido.</h2>
     </div>
     <div class="idiomas">
       <div class="idi ap" style="background:var(--azul);--o:var(--azul-o)"><div class="eti">English</div><h3>Inglés</h3><p>Desde lo básico hasta un nivel intermedio y avanzado.</p><img src="img/ic-mundo.webp" alt=""></div>
@@ -402,11 +430,11 @@ footer small{opacity:.6}
       <div>
         <div class="eti">Valor por hora</div>
         <div class="v">$30.000<small>COP</small></div>
-        <ul><li>Clase personalizada</li><li>Material de repaso</li><li>Plataforma interactiva</li><li>Inglés o francés</li></ul>
+        <ul><li>Clase 1 a 1 personalizada</li><li>Material de repaso</li><li>Acceso a tu plataforma</li><li>Inglés o francés</li></ul>
       </div>
       <div class="lado">
         <a class="btn btn-sol wa" href="#">Agenda tu primera clase</a>
-        <p>Respondemos por WhatsApp</p>
+        <p>Cuéntanos tu meta y te decimos cómo empezar</p>
       </div>
       <img class="mz" src="img/celebrar.webp" alt="">
     </div>
@@ -421,14 +449,15 @@ footer small{opacity:.6}
       <h2>En tres pasos.</h2>
     </div>
     <div class="pasos3">
-      <div class="paso ap" style="--c:var(--azul)"><span class="eti">Paso 1</span><b>Escríbenos</b><p>Cuéntanos qué idioma quieres aprender y para qué lo necesitas.</p></div>
-      <div class="paso ap" style="--c:var(--lila)"><span class="eti">Paso 2</span><b>Primera clase</b><p>Vemos tu nivel y definimos juntos el enfoque.</p></div>
-      <div class="paso ap" style="--c:var(--rosa)"><span class="eti">Paso 3</span><b>A avanzar</b><p>Clases, material y tu plataforma para repasar.</p></div>
+      <div class="paso ap" style="--c:var(--azul)"><span class="eti">Paso 1</span><b>Escríbenos</b><p>Por WhatsApp. Cuéntanos qué idioma quieres y para qué lo necesitas.</p></div>
+      <div class="paso ap" style="--c:var(--lila)"><span class="eti">Paso 2</span><b>Primera clase</b><p>Vemos tu nivel y armamos tu plan.</p></div>
+      <div class="paso ap" style="--c:var(--rosa)"><span class="eti">Paso 3</span><b>Notas el avance</b><p>Clase a clase, con material y plataforma para no frenar.</p></div>
     </div>
     <div class="faq">
       <details class="ap"><summary>¿Necesito saber algo del idioma para empezar?</summary><p>No. Puedes empezar desde cero. En la primera clase vemos tu nivel y arrancamos desde donde estés.</p></details>
       <details class="ap"><summary>¿Qué incluyen los $30.000?</summary><p>Una hora de clase personalizada, el material de repaso de esa clase y el acceso a tu plataforma, donde quedan guardadas tus clases y recursos.</p></details>
       <details class="ap"><summary>¿Puedo enfocarme solo en hablar?</summary><p>Sí. Tú decides el enfoque: hablar, conversación, gramática, escucha o una mezcla. Lo ajustamos según lo que necesites.</p></details>
+      <details class="ap"><summary>¿Y si ya intenté aprender y lo dejé?</summary><p>Es lo más común. Por eso las clases van a tu ritmo, sobre lo que te interesa, y entre clases tienes material corto para no perder el hilo.</p></details>
       <details class="ap"><summary>¿Cómo agendo una clase?</summary><p>Escríbenos por WhatsApp al 312 830 3205 y cuadramos el día y la hora.</p></details>
     </div>
   </div>
@@ -438,8 +467,8 @@ footer small{opacity:.6}
 <section class="cierre">
   <div class="cont ap">
     <img class="mz" src="img/celebrar.webp" alt="Manzana celebrando">
-    <h2>¿Empezamos?</h2>
-    <p>Escríbenos y cuadramos tu primera clase.</p>
+    <h2>Tu primera clase está a un mensaje.</h2>
+    <p>Escríbenos, cuéntanos tu meta y cuadramos el horario.</p>
     <a class="btn btn-wa wa" href="#"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2c.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Escríbenos por WhatsApp</a>
     <p class="num">o al <b>312 830 3205</b></p>
   </div>
